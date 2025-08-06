@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projeto colaborativo entre Professor Rafael e Jhuan Pablo">
+  <title>Projeto Colaborativo | Rafael & Jhuan</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js" as="script">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="content">
+    <header>
+      <h1 class="team-title">
+        <span class="gradient-text">Rafael</span> & 
+        <span class="gradient-text">Jhuan</span>
+      </h1>
+      <p class="subtitle">Projeto Colaborativo de Programação</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2><span class="emoji">👥</span> Sobre a Equipe</h2>
+        <div class="team-members">
+          <div class="member">
+            <h3>Professor Rafael Assis Santos</h3>
+            <p>Orientador e especialista em desenvolvimento web.</p>
+          </div>
+          <div class="member">
+            <h3>Jhuan Pablo</h3>
+            <p>Programador júnior em ascensão.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="emoji">🎓</span> Contribuição do Professor</h2>
+        <ul class="contributions">
+          <li>Orientação pedagógica</li>
+          <li>Revisão de código</li>
+          <li>Abordagens criativas</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="emoji">💻</span> Contribuição do Jhuan</h2>
+        <ul class="contributions">
+          <li>Desenvolvimento do código</li>
+          <li>Implementação do design</li>
+          <li>Elementos criativos</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="emoji">📱</span> Contatos</h2>
+        <div class="contact-grid">
+          <div class="contact-group">
+            <h3>Professor Rafael</h3>
+            <a href="https://github.com/professor-rafael" target="_blank" rel="noopener" class="contact-item">
+              <img width="40" height="40" src="github.webp" alt="GitHub" loading="lazy">
+              <p>GitHub</p>
+            </a>
+          </div>
+          
+          <div class="contact-group">
+            <h3>Jhuan Pablo</h3>
+            <a href="https://github.com/Jhuanpablo13" target="_blank" rel="noopener" class="contact-item">
+              <img width="40" height="40" src="github.webp" alt="GitHub" loading="lazy">
+              <p>GitHub</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="footer-text">Projeto colaborativo © 2025</p>
+      <button class="back-to-top" aria-label="Voltar ao topo">↑</button>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <script src="sketch.js" defer></script>
+  <script>
+    // Controle do botão de voltar ao topo otimizado
+    const backToTop = document.querySelector('.back-to-top');
+    
+    function toggleBackToTop() {
+      if (window.scrollY > 300) {
+        backToTop.style.opacity = '1';
+        backToTop.style.pointerEvents = 'auto';
+      } else {
+        backToTop.style.opacity = '0';
+        backToTop.style.pointerEvents = 'none';
+      }
+    }
+    
+    window.addEventListener('scroll', toggleBackToTop, {passive: true});
+    
+    backToTop.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+    
+    // Carregamento inicial
+    toggleBackToTop();
+  </script>
+</body>
+</html>
